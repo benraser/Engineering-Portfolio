@@ -2,9 +2,11 @@
 
 Collection of applied Python scripts, experimental data post processing and graphs, engineering calculators, plotting templates, and interactive games built by **Benjamin Raser** (Mechanical Engineering, University of Vermont).
 
-![4130 Quenched and Tempered Stress-Strain Curve][def2]
+![AISI 4130 Quenched Engineering Stress vs. Strain](Graphing%20codes/Eng%20Stress%20vs%20Strain%20Curves/4130%20-%20Quenched%20SVS.png)
 
 ![CT12.5 Load vs CMOD Stage 1 and 2][def]
+
+![2048 Python Game](Games/2048%20Game.png)
 
 ## Repository Structure
 Python-Engineering-Portfolio/
