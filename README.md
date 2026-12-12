@@ -14,7 +14,7 @@ Collection of applied Python scripts for materials and structural data analysis,
 
 | 2048 (`03_Games/2048 Game.py`) | Block Blast (`03_Games/Block Blast Game.py`) |
 | :---: | :---: |
-| <img src="Games/2048%20Game.png" alt="2048 Python Game" width="280" /> | <img src="Games/Block%20Blast.png" alt="Block Blast Python Game" width="460" /> |
+| <img src="03_Games/2048%20Game.png" alt="2048 Python Game" width="280" /> | <img src="03_Games/Block%20Blast.png" alt="Block Blast Python Game" width="460" /> |
 
 
 ## Repository Structure
