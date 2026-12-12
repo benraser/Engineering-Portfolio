@@ -1,6 +1,6 @@
 # Python-Engineering-Portfolio
 
-> **Full Engineering Portfolio (PDF):** View my broader mechanical engineering portfolio (CAD, FEA, composites, machining, and hardware prototypes) in [`Portfolio/Benjamin_Raser_Engineering_Portfolio.pdf`](0_Portfolio/Benjamin_Raser_Engineering_Portfolio.pdf).
+> **Full Engineering Portfolio (PDF):** View my broader mechanical engineering portfolio (CAD, FEA, composites, machining, and hardware prototypes) in [`Portfolio/Benjamin_Raser_Engineering_Portfolio.pdf`](01_Portfolio/Benjamin_Raser_Engineering_Portfolio.pdf).
 
 Collection of applied Python scripts for materials and structural data analysis, engineering calculators, plotting templates, and interactive games by **Benjamin Raser** (Mechanical Engineering, University of Vermont).
 
