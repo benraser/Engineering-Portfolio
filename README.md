@@ -11,8 +11,9 @@ Colletion of applied Python scripts for materials and structural data analysis, 
 ## Interactive Applications
 
 **2048 (`Games/2048_final_version.py`):** Tile-sliding game built in Python
+
 <img src="Games/2048%20Game.png" alt="2048 Python Game" width="320" />
-![2048 Python Game](Games/2048%20Game.png)
+
 
 ## Repository Structure
 
