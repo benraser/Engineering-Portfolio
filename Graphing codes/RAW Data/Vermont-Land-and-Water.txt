@@ -1,0 +1,21 @@
+	Area (Square miles)		
+	Total	Water	Land
+ 	 	 	 
+Bolton town	42.79	0.31	42.48
+Buels gore	5.05	0	5.05
+Burlington city	15.48	4.92	10.56
+Charlotte town	50.44	8.96	41.48
+Colchester town	58.63	21.75	36.88
+Essex town	39.32	0.31	39.01
+Hinesburg town	40.12	0.3	39.81
+Huntington town	38.15	0.01	38.14
+Jericho town	35.45	0.05	35.39
+Milton town	60.89	9.43	51.46
+Richmond town	32.33	0.49	31.84
+Shelburne town	44.89	20.58	24.31
+South Burlington city	29.62	12.98	16.64
+St. George town	3.59	0	3.59
+Underhill town	51.4	0.05	51.35
+Westford town	39.29	0.03	39.26
+Williston town	30.71	0.37	30.34
+Winooski city	1.51	0.08	1.43
