@@ -2,6 +2,10 @@
 
 Collection of applied Python scripts, experimental data post processing and graphs, engineering calculators, plotting templates, and interactive games built by **Benjamin Raser** (Mechanical Engineering, University of Vermont).
 
+![4130 Quenched and Tempered Stress-Strain Curve][def2]
+
+![CT12.5 Load vs CMOD Stage 1 and 2][def]
+
 ## Repository Structure
 Python-Engineering-Portfolio/
 ├── Games/                              # Interactive Python games (2048, Block Blast, etc.)
@@ -15,3 +19,6 @@ Python-Engineering-Portfolio/
 ├── Templates/                          # Reusable plotting and curve-fitting templates
 ├── zCalculators/                       # Engineering and mathematical calculation utilities
 └── README.md                           # Repository overview and usage instructions
+
+[def]: Graphing%20codes/CT12.5%20Testing/Load%20vs%20CMOD%20-%20KIC%20-%20Stage%201%202.png
+[def2]: Graphing%20codes/Eng%20Stress%20vs%20Strain%20Curves/4130%20-%20QuenchedTempered%20SVS.png
