@@ -1,6 +1,6 @@
 # Python-Engineering-Portfolio
 
-Applied Python scripts for materials and structural data analysis, engineering calculators, plotting templates, and interactive games by **Benjamin Raser** (Mechanical Engineering, University of Vermont).
+Colletion of applied Python scripts for materials and structural data analysis, engineering calculators, plotting templates, and interactive games by **Benjamin Raser** (Mechanical Engineering, University of Vermont).
 
 ## Featured Plots
 
@@ -11,7 +11,7 @@ Applied Python scripts for materials and structural data analysis, engineering c
 ## Interactive Applications
 
 **2048 (`Games/2048_final_version.py`):** Tile-sliding game built in Python
-
+<img src="Games/2048%20Game.png" alt="2048 Python Game" width="320" />
 ![2048 Python Game](Games/2048%20Game.png)
 
 ## Repository Structure
